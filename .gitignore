@@ -1,0 +1,15 @@
+Project.md
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info
+dist/
+build/
+
+# Large data files
+training.1600000.processed.noemoticon.csv
+
